@@ -1,12 +1,12 @@
 {
-    "version":  "0.6.13",
-    "tag":  "v0.6.13",
+    "version":  "0.6.14",
+    "tag":  "v0.6.14",
     "released":  "2026-12-09",
-    "file":  "TcAi-Setup-0.6.13.exe",
-    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.13/TcAi-Setup-0.6.13.exe",
-    "sha256":  "59c56e19e540031cb6a3f49f4c0bed08c351dc23efe1ffae6779061de8ac7b05",
-    "size":  38738432,
+    "file":  "TcAi-Setup-0.6.14.exe",
+    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.14/TcAi-Setup-0.6.14.exe",
+    "sha256":  "aa26cbf4c8cdc515cec85f873a5d13d79d8d424b8435f5834eae6e4f85854f2d",
+    "size":  38743048,
     "silentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /RELAUNCH=1",
     "thumbprint":  "3D33A012D09FC3A21CBD82F1A0483318A7D441A6",
-    "notes":  "업무 기록: 정한 시각마다 그 시간대 프로그램 사용을 보여 주고 기존·신규·지난 작업을 체크해 확정, 일 마감에 팀별 진행과 담당자, 확정 안 한 날은 아침 알림으로 날짜별 정리, 주간~연간 현황. 기록 파일은 암호화(Windows 계정 + 복구 암호)되고 기록 폴더는 설정에서 바꿀 수 있음. 기본 꺼짐, 트레이 아이콘의 업무 기록 메뉴나 /업무 설정 에서 켭니다."
+    "notes":  "업무 기록: 작업을 고르고 하위로 + 로 하위 작업을 넣을 수 있음(상위와 함께 체크·지난 작업 이동), 작업 이름 바꾸기 단추와 F2. Claude·Codex 를 쓴 시간에 작업 폴더 이름을 프로그램 사용 기록에 붙임(대화 내용은 읽지 않음)."
 }
