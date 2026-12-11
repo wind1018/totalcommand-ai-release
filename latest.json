@@ -1,12 +1,12 @@
 {
-    "version":  "0.6.14",
-    "tag":  "v0.6.14",
-    "released":  "2026-12-09",
-    "file":  "TcAi-Setup-0.6.14.exe",
-    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.14/TcAi-Setup-0.6.14.exe",
-    "sha256":  "aa26cbf4c8cdc515cec85f873a5d13d79d8d424b8435f5834eae6e4f85854f2d",
-    "size":  38743048,
+    "version":  "0.6.15",
+    "tag":  "v0.6.15",
+    "released":  "2026-12-11",
+    "file":  "TcAi-Setup-0.6.15.exe",
+    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.15/TcAi-Setup-0.6.15.exe",
+    "sha256":  "426df80c51650355ead765372c8d4673bc890fbca222a14b05bdf8591fcc6970",
+    "size":  38745104,
     "silentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /RELAUNCH=1",
     "thumbprint":  "3D33A012D09FC3A21CBD82F1A0483318A7D441A6",
-    "notes":  "업무 기록: 작업을 고르고 하위로 + 로 하위 작업을 넣을 수 있음(상위와 함께 체크·지난 작업 이동), 작업 이름 바꾸기 단추와 F2. Claude·Codex 를 쓴 시간에 작업 폴더 이름을 프로그램 사용 기록에 붙임(대화 내용은 읽지 않음)."
+    "notes":  "업무 기록: 작업을 고르면 이름 바꾸기·상위로·하위로·끝냄·삭제 단추(F2, Alt+화살표, Delete). 삭제는 등록한 날에만 됩니다. 현황에서 하위 작업을 체크한 날은 상위 줄 없이 상위 › 하위 한 줄로 보입니다."
 }
