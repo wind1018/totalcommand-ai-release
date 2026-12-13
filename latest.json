@@ -1,12 +1,12 @@
 {
-    "version":  "0.6.16",
-    "tag":  "v0.6.16",
+    "version":  "0.6.17",
+    "tag":  "v0.6.17",
     "released":  "2026-12-13",
-    "file":  "TcAi-Setup-0.6.16.exe",
-    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.16/TcAi-Setup-0.6.16.exe",
-    "sha256":  "759fffc691c40c5ce8ff8dad1bebf2fa753ee385f575d8a9e09639061ecfbabc",
-    "size":  38766832,
+    "file":  "TcAi-Setup-0.6.17.exe",
+    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.17/TcAi-Setup-0.6.17.exe",
+    "sha256":  "977681715beed367036adfc291ee3a44e8a5ab3af27829a668a2260abb7a6d4a",
+    "size":  38768448,
     "silentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /RELAUNCH=1",
     "thumbprint":  "3D33A012D09FC3A21CBD82F1A0483318A7D441A6",
-    "notes":  "프로젝트 관리: 여러 번 나눠 하는 일을 프로젝트로 등록하면 폴더의 AGENTS.md 인계 파일을 새 대화에서 먼저 읽고 이어 갑니다. 이름·키워드로 말하거나 TC 폴더가 프로젝트 안이면 자동으로 붙습니다. 토미가 일하면서 할 일 상태와 처리 기록(한 일·명령·바뀐 파일·결정)을 알아서 남깁니다. 트레이·입력칸 아래 칩·/프로젝트 로 여는 프로젝트 창에서 할 일 트리·처리 기록·지침을 보고 고칠 수 있습니다."
+    "notes":  "확인 명령 사전 허용: 프로젝트 창에서 이 프로젝트에서는 확인만 하는 명령(조회)을 묻지 않음 을 켜면 그 프로젝트 대화에서 서비스·포트·디스크·SQL 조회 같은 확인 명령은 승인 카드 없이 실행합니다. 바꾸기·지우기·프로그램 실행·인터넷·파일 내용 읽기·관리자 권한은 계속 묻고, 실행한 명령 전문은 답 끝에 보입니다. 변수로 속성 값을 읽는 조회도 확인 명령으로 인정해 계속 허용 버튼이 뜨게 했습니다."
 }
