@@ -1,12 +1,12 @@
 {
-    "version":  "0.6.17",
-    "tag":  "v0.6.17",
-    "released":  "2026-12-13",
-    "file":  "TcAi-Setup-0.6.17.exe",
-    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.17/TcAi-Setup-0.6.17.exe",
-    "sha256":  "977681715beed367036adfc291ee3a44e8a5ab3af27829a668a2260abb7a6d4a",
-    "size":  38768448,
+    "version":  "0.6.18",
+    "tag":  "v0.6.18",
+    "released":  "2026-12-14",
+    "file":  "TcAi-Setup-0.6.18.exe",
+    "url":  "https://github.com/wind1018/totalcommand-ai-release/releases/download/v0.6.18/TcAi-Setup-0.6.18.exe",
+    "sha256":  "e04c60f7b31055b353c5d0c374822d50e51c7568400a4ac5af253ce6fbdf92dc",
+    "size":  38782272,
     "silentArgs":  "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /RELAUNCH=1",
     "thumbprint":  "3D33A012D09FC3A21CBD82F1A0483318A7D441A6",
-    "notes":  "확인 명령 사전 허용: 프로젝트 창에서 이 프로젝트에서는 확인만 하는 명령(조회)을 묻지 않음 을 켜면 그 프로젝트 대화에서 서비스·포트·디스크·SQL 조회 같은 확인 명령은 승인 카드 없이 실행합니다. 바꾸기·지우기·프로그램 실행·인터넷·파일 내용 읽기·관리자 권한은 계속 묻고, 실행한 명령 전문은 답 끝에 보입니다. 변수로 속성 값을 읽는 조회도 확인 명령으로 인정해 계속 허용 버튼이 뜨게 했습니다."
+    "notes":  "백그라운드 작업: 오래 걸리는 일(DB 복원·큰 복사·빌드 등)은 숨은 창에서 따로 돌리고, 패널 아래 백그라운드 칩과 관리 창(/백그라운드)에서 진행 중·로그·멈추기를 봅니다. 끝나면 그 대화에 알리고 결과를 이어서 확인합니다. 이미 띄운 프로세스도 지켜보게 할 수 있습니다. 진행 상황 SQL 조회가 계속 허용 중에도 카드가 뜨던 문제를 고쳤고, 여러 단계 작업에서 필요한 설정은 미리 확인해 앞 단계에 합치도록 했습니다."
 }
